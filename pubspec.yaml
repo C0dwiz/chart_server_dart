@@ -1,0 +1,16 @@
+name: chart_server_dart
+description: This project is a simple, high-performance HTTP API built with Dart and the Shelf framework. It dynamically generates and serves customizable bar chart images (PNG format) based on data and optional color configurations passed in a JSON request body.
+version: 1.0.0
+repository: https://github.com/C0dwiz/chart_server_dart
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  shelf: ^1.4.1
+  shelf_router: ^1.1.4
+  image: ^4.1.3
+
+dev_dependencies:
+  lints: ^6.0.0
+  test: ^1.25.6
